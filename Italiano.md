@@ -2,7 +2,7 @@
 
 Un'applicazione Android nativa sviluppata in Java in modo indipendente per il trasferimento di file all'interno della rete locale (LAN). Il suo obiettivo è offrire compatibilità con il rilevamento dei dispositivi e le API di caricamento del protocollo LocalSend Protocol v2.2 su dispositivi datati (da Android 2.3 fino ad Android 6.0 / da API 9 ad API 23). Il progetto non fa riferimento, non importa e non compila directory di codice sorgente di LocalSend.
 
-Versione attuale: `1.2` (versionCode 3).
+Versione attuale: `1.3` (versionCode 5).
 
 ## Download e Installazione
 
