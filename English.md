@@ -6,7 +6,7 @@ Current Version: `1.3` (versionCode 5).
 
 ## Download & Installation
 
-Pre-compiled APK files are available for direct download and installation from the **[[GitHub Releases](https://www.google.com/search?q=https://github.com/Creadores-Program/legacysend/releases)](https://www.google.com/search?q=https://github.com/Creadores-Program/legacysend/releases)** page of this repository. Manual compilation is not required. Releases include v1 signatures ready for direct installation on legacy devices (Android 2.3 to 6.0).
+Pre-compiled APK files are available for direct download and installation from the **[GitHub Releases](https://github.com/Creadores-Program/legacysend/releases)** page of this repository. Manual compilation is not required. Releases include v1 signatures ready for direct installation on legacy devices (Android 2.3 to 6.0).
 
 ## Building from Source (Optional)
 
