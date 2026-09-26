@@ -125,7 +125,7 @@ L'application DocumentsUI du micrologiciel Kindle conserve les enregistrements d
 
 En raison de l'absence de suites de chiffrement communes entre le TLS système d'Android 4.4 et LocalSend 1.17.0, la réception sur API 19–20 fonctionne en mode HTTP comme le permet la spécification du protocole. Dans cette direction, les fichiers et métadonnées ne sont pas chiffrés via TLS, bien que les vérifications d'IP d'origine, les ID de session aléatoires et les jetons uniques par fichier restent actifs. À utiliser uniquement sur des réseaux locaux de confiance. Tous les transferts sortants depuis LegacySend et la réception sur API 9–18 / API 21–23 maintiennent le chiffrement HTTPS et le pinning de certificat.
 
-Pour plus de détails sur les spécifications et les points de terminaison de l'API, consultez [[docs/protocol.md](https://www.google.com/search?q=docs/protocol.md)](https://www.google.com/search?q=docs/protocol.md).
+Pour plus de détails sur les spécifications et les points de terminaison de l'API, consultez [docs/protocol.md](https://github.com/Blithe-Chiang/legacysend/blob/main/docs/protocol.md).
 
 ## Contributions
 
