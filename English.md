@@ -125,7 +125,7 @@ The DocumentsUI app on Kindle firmware retains records of deleted or moved downl
 
 Due to the lack of overlapping cipher suites between Android 4.4 system TLS and LocalSend 1.17.0, reception on API 19–20 operates in HTTP mode as allowed by the protocol specification. In this direction, files and metadata are not encrypted via TLS, though origin IP checks, random session IDs, and per-file tokens remain active. Use only on trusted local networks. Outgoing transfers from LegacySend and receiving on API 9–18 / API 21–23 enforce HTTPS encryption and certificate pinning.
 
-For additional specification details and API endpoints, refer to [[docs/protocol.md](https://www.google.com/search?q=docs/protocol.md)](https://www.google.com/search?q=docs/protocol.md).
+For additional specification details and API endpoints, refer to [docs/protocol.md](https://github.com/Blithe-Chiang/legacysend/blob/main/docs/protocol.md).
 
 ## Contributing
 
