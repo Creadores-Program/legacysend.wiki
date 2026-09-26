@@ -125,7 +125,7 @@ L'app DocumentsUI del firmware Kindle conserva i dati dei download eliminati o s
 
 A causa della mancanza di cifrari in comune tra il TLS di sistema di Android 4.4 e LocalSend 1.17.0, la ricezione su API 19–20 opera in modalità HTTP, come consentito dalle specifiche del protocollo. In questa modalità, i file e i metadati non viaggiano cifrati via TLS, sebbene rimangano attivi i controlli sull'IP di origine, ID di sessione casuali e token univoci per file. Si consiglia l'uso esclusivo in reti locali fidate. Tutti i trasferimenti in uscita da LegacySend e la ricezione su API 9–18 / API 21–23 mantengono la cifratura HTTPS e il certificate pinning.
 
-Per ulteriori dettagli sulle specifiche e sugli endpoint API, consulta [[docs/protocol.md](https://www.google.com/search?q=docs/protocol.md)](https://www.google.com/search?q=docs/protocol.md).
+Per ulteriori dettagli sulle specifiche e sugli endpoint API, consulta [docs/protocol.md](https://github.com/Blithe-Chiang/legacysend/blob/main/docs/protocol.md).
 
 ## Contribuire
 
