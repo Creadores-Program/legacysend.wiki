@@ -125,7 +125,7 @@ La aplicación DocumentsUI de la GPU de Kindle conserva registros de descargas e
 
 Debido a la falta de cifrados en común entre el servidor TLS de Android 4.4 y el cliente Rust de LocalSend 1.17.0, la recepción en API 19–20 opera bajo el modo HTTP oficial del protocolo. En esta dirección, los archivos y metadatos no viajan cifrados por TLS, aunque se mantienen las verificaciones de IP de origen, ID de sesión y tokens únicos por archivo. Se recomienda su uso exclusivo en redes locales de confianza. Todos los envíos salientes desde LegacySend y la recepción en API 9–18 y API 21–23 mantienen cifrado HTTPS y fijado de certificados.
 
-Para detalles adicionales sobre la especificación y los endpoints, consulta [[docs/protocol.md](https://www.google.com/search?q=docs/protocol.md)](https://www.google.com/search?q=docs/protocol.md).
+Para detalles adicionales sobre la especificación y los endpoints, consulta [docs/protocol.md](https://github.com/Blithe-Chiang/legacysend/blob/main/docs/protocol.md).
 
 ## Contribuciones
 
